@@ -6,8 +6,8 @@
 - [4월 10일](https://github.com/vvtoonA/node/wiki/4월-10일)
 - [4월 11일](https://github.com/vvtoonA/node/wiki/4월-11일)
 
-## 3. 스프린트 회고록
-- [Sprint1](https://github.com/vvtoonA/node/wiki/Sprint1)
+## 3. 업데이트 일지
+- [update1](https://github.com/vvtoonA/node/wiki/update1)
 
 ## 4. 기타 자료
 - [팀 컨벤션](https://github.com/vvtoonA/node/wiki/팀-컨벤션)
