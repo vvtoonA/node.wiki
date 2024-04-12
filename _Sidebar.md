@@ -1,10 +1,8 @@
 ## 1. 홈
 [홈으로 바로가기](https://github.com/vvtoonA/node/wiki)
 
-## 2. 데일리 스크럼 회고록
-### 4/11 ~ 4/14
-- [4월 10일](https://github.com/vvtoonA/node/wiki/4월-10일)
-- [4월 11일](https://github.com/vvtoonA/node/wiki/4월-11일)
+## 2. 스크럼 및 회고록
+- [4월 12일](https://github.com/vvtoonA/node/wiki/4월-12일)
 
 ## 3. 업데이트 일지
 - [update1](https://github.com/vvtoonA/node/wiki/update1)
