@@ -3,6 +3,7 @@
 
 ## 2. 스크럼 및 회고록
 - [4월 12일](https://github.com/vvtoonA/node/wiki/4월-12일)
+- [4월 16일](https://github.com/vvtoonA/node/wiki/4월-16일)
 
 ## 3. 업데이트 일지
 - [update1](https://github.com/vvtoonA/node/wiki/update1)
